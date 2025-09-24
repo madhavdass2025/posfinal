@@ -62,7 +62,7 @@ $items = $stmt_items->get_result();
                     <tr>
                         <td class="title">
                             <?php if (!empty($company_info['company_logo'])): ?>
-                                <img src="/assets/images/<?php echo $company_info['company_logo']; ?>" style="width:100%; max-width:150px;">
+                                <img src="<?php echo BASE_URL . 'assets/images/' . $company_info['company_logo']; ?>" style="width:100%; max-width:150px;">
                             <?php else: ?>
                                 <?php echo htmlspecialchars($company_info['company_name']); ?>
                             <?php endif; ?>

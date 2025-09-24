@@ -15,4 +15,10 @@ if ($conn->connect_error) {
 
 // Set character set to UTF-8
 $conn->set_charset("utf8");
+
+// Dynamically define the BASE_URL
+$protocol = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off' || $_SERVER['SERVER_PORT'] == 443) ? "https://" : "http://";
+$host = $_SERVER['HTTP_HOST'];
+$path = rtrim(dirname($_SERVER['PHP_SELF']), '/\\');
+define('BASE_URL', $protocol . $host . $path . '/');
 ?>
