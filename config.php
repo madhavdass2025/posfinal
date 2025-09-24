@@ -15,7 +15,4 @@ if ($conn->connect_error) {
 
 // Set character set to UTF-8
 $conn->set_charset("utf8");
-
-// Base URL
-define('BASE_URL', 'http://localhost/medical-pos/'); // Adjust this to your project's URL
 ?>
